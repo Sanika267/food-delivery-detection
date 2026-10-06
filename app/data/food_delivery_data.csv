@@ -1,0 +1,13 @@
+Age,Gender,Marital Status,Occupation,Monthly Income,Educational Qualifications,Family size,Customer Type,Pin code,Feedback,Output
+20,Female,Single,Student,No Income,Post Graduate,4,Frequent,560001,Good,Yes
+24,Female,Single,Student,Below Rs.10000,Post Graduate,3,Regular,560002,Very Good,Yes
+22,Male,Single,Student,Below Rs.10000,Graduate,3,Regular,560003,Average,No
+22,Female,Single,Student,No Income,Graduate,6,Frequent,560004,Excellent,Yes
+22,Male,Single,Student,Below Rs.10000,Post Graduate,4,Frequent,560005,Good,Yes
+30,Female,Married,Employee,Rs.10000-25000,Graduate,5,Regular,560006,Average,No
+35,Male,Married,Employee,Rs.10000-25000,Post Graduate,4,Regular,560007,Good,Yes
+28,Female,Single,Employee,Below Rs.10000,Graduate,3,Occasional,560008,Poor,No
+41,Male,Married,Employee,Above Rs.25000,Graduate,6,Frequent,560009,Excellent,Yes
+26,Female,Single,Student,No Income,Graduate,2,Occasional,560010,Average,No
+33,Male,Married,Employee,Above Rs.25000,Post Graduate,5,Frequent,560011,Very Good,Yes
+45,Female,Married,Other,Above Rs.25000,Post Graduate,7,Regular,560012,Poor,No
